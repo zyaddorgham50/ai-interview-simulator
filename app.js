@@ -566,8 +566,17 @@
       else links[i].removeAttribute('aria-current');
     }
     var ta = document.getElementById('answer');
-    if (ta) ta.focus();
-    window.scrollTo(0, 0);
+    if (ta) {
+      try { ta.focus({ preventScroll: true }); } catch (e) { ta.focus(); }
+      window.scrollTo(0, document.body.scrollHeight);
+    } else {
+      var cards = document.querySelectorAll('.feedback');
+      if (cards.length && parts[0] === 'session') {
+        cards[cards.length - 1].scrollIntoView({ block: 'center' });
+      } else {
+        window.scrollTo(0, 0);
+      }
+    }
   }
   function render() { route(); }
 
