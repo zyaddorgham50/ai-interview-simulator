@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>AI Frontend Interview Simulator — Zyad Dorgham</title>
+<meta name="description" content="Practise a frontend interview: pick a level, answer questions, and get scored feedback on every answer." />
+<meta name="theme-color" content="#0b1020" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%236d5efc'/%3E%3Cpath d='M10 12h12M10 16h8M10 20h10' stroke='white' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="glow" aria-hidden="true"></div>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9 9 0 0 1-4-.9L3 21l1.9-4.6A8.4 8.4 0 0 1 3.6 11 8.4 8.4 0 0 1 12 3a8.4 8.4 0 0 1 9 8.5Z"/></svg>
+      </span>
+      <span class="brand-text">Interview<b>Sim</b></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#/" data-nav="home">Practice</a>
+      <a href="#/history" data-nav="history">History</a>
+    </nav>
+    <span class="chip-note" title="Questions and scoring run locally in your browser">Local engine · no API key</span>
+  </div>
+</header>
+
+<main id="main" tabindex="-1"></main>
+
+<footer class="foot">
+  <p>AI Frontend Interview Simulator — a portfolio demo by <a href="https://github.com/ZyadDorgham" target="_blank" rel="noopener">Zyad Dorgham</a>.</p>
+  <p class="muted">Questions and scoring run in this browser. Nothing you type leaves your device, and sessions are stored locally.</p>
+</footer>
+
+<div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
